@@ -1,0 +1,17 @@
+{
+  "type": "backpackmod:backpack_upgrade",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "key": {
+    "#": "minecraft:iron_ingot",
+    "X": "backpackmod:copper_backpack"
+  },
+  "result": {
+    "id": "backpackmod:iron_backpack",
+    "count": 1
+  }
+}

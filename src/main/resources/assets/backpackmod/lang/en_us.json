@@ -1,0 +1,11 @@
+{
+  "itemGroup.backpackmod.backpacks": "Backpacks",
+  "key.categories.backpackmod.backpacks": "Backpack Mod",
+  "key.backpackmod.open_backpack": "Open Backpack",
+  "item.backpackmod.leather_backpack": "Leather Backpack",
+  "item.backpackmod.copper_backpack": "Copper Backpack",
+  "item.backpackmod.iron_backpack": "Iron Backpack",
+  "item.backpackmod.gold_backpack": "Golden Backpack",
+  "item.backpackmod.diamond_backpack": "Diamond Backpack",
+  "item.backpackmod.netherite_backpack": "Netherite Backpack"
+}

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "backpackmod:leather_backpack",
+    "backpackmod:copper_backpack",
+    "backpackmod:iron_backpack",
+    "backpackmod:gold_backpack",
+    "backpackmod:diamond_backpack",
+    "backpackmod:netherite_backpack"
+  ]
+}

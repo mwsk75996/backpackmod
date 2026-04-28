@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "backpackmod",
+	"version": "1.0.0",
+
+	"name": "Backpack Mod",
+	"description": "Wearable backpacks using Trinkets",
+	"authors": [
+		"Emil"
+	],
+
+	"environment": "*",
+
+	"entrypoints": {
+		"main": [
+			"com.emil.backpacks.BackpackMod"
+		],
+		"client": [
+			"com.emil.backpacks.client.BackpackModClient"
+		]
+	},
+
+	"mixins": [
+		"modid.mixins.json",
+		"modid.client.mixins.json"
+	],
+
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"trinkets": ">=3.11.0-beta.2"
+	}
+}
